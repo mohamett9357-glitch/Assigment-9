@@ -1,0 +1,79 @@
+/* Nidaamka Guud */
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+    background-color: #f9f9f9;
+    color: #333;
+    padding: 20px;
+}
+
+header {
+    text-align: center;
+    margin-bottom: 40px;
+}
+
+header h1 {
+    color: #2c3e50;
+    margin-bottom: 10px;
+}
+
+/* 1. Flexbox Container */
+.gallery-container {
+    display: flex;
+    flex-wrap: wrap; /* Wuxuu ka dhigaa inuu hoos u dhaco marka shaashadu yaraato */
+    justify-content: center;
+    gap: 25px; /* Masaafada u dhaxaysa Box-yada */
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+/* 2. Sifooyinka Box kasta (Gallery Item) */
+.gallery-item {
+    background-color: #ffffff;
+    width: 280px; /* Ballaca rasmiga ah ee Laptop-ka */
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.05);
+    text-align: center;
+    transition: transform 0.3s ease;
+}
+
+.gallery-item:hover {
+    transform: translateY(-5px); /* In yar ayuu kor u kacayaa marka mouse-ka la dul dhigo */
+}
+
+/* 3. Sawirka Wareegga ah leh line-ka cagaarka ah (Sida tusaalahaaga) */
+.image-wrapper {
+    width: 180px;
+    height: 180px;
+    margin: 0 auto 20px auto;
+    border-radius: 50%;
+    border: 3px solid #4CAF50; /* Line cagaar ah */
+    padding: 5px; /* Masaafada u dhaxaysa line-ka iyo sawirka */
+    overflow: hidden;
+}
+
+.image-wrapper img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    border-radius: 50%;
+}
+
+/* 4. Qoraalada hoos ku qoran */
+.gallery-item h1 {
+    font-size: 1.3rem;
+    color: #4CAF50; /* Midabka Cagaarka ah ee cinwaanka */
+    margin-bottom: 12px;
+}
+
+.gallery-item p {
+    font-size: 0.95rem;
+    color: #666;
+    line-height: 1.5;
+}
